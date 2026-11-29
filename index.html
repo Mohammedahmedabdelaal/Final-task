@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="er" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+    <style>
+        th{background-color: rgb(87, 38, 147);color: white;}
+    </style>
+</head>
+<body style="background-color: aliceblue;">
+    <h1 style="text-align: center;">معهد الدلتا العالى</h1>
+    <h1 style="text-align: center;line-height: 0px;">لنظم المعلومات الاداريه والمحاسبيه</h1>
+    <h4 style="text-align: center;color: rgba(0, 0, 0, 0.458);">مادة تطبيقات  الانترنت والمنصات اإللكرتونية</h4>
+    <h1 style="color: rgb(77, 8, 130);text-align: center;font-size:200px;">JS</h1>
+    
+    <table border="2" style="height: 200px;width: 500px;text-align: center;margin: auto;">
+        <tr>
+        <td> محمداحمد محمدعبد المقصود عبد العال</td>
+        <th> اسم الطالب</th>
+    </tr>
+    <tr>
+        <td>2502787</td>
+        <th>الرقم الجامعى</th>
+    </tr>
+    <tr>
+        <td>116</td>
+        <th>رقم  السكشن</th>
+    </tr>
+    <tr>
+        <td>Javascript</td>
+        <th>عنوان التقرير</th>
+    </tr>
+    </table>
+    <hr>
+    <br>
+    <img src="download.png" alt="css" style="margin: auto;display: block;height: 400px;">
+    <br>
+    <hr>
+    <h2>مقدمة</h2>
+<p><strong>جافاسكريبت (JavaScript أو JS)</strong> هي لغة برمجة عالية المستوى تعمل داخل المتصفح، وهي أساس تفاعل صفحات الويب مع المستخدم. ظهرت عام <b>1995</b> على يد <strong>برندان آيك</strong> في شركة نتسكيب، ثم تحولت إلى معيار دولي اسمه <b>ECMAScript</b>.</p>
+<p>ورغم تشابه الاسم، هي لغة مختلفة تمامًا عن لغة <b>جافا (Java)</b>. ومع ظهور بيئة <b>Node.js</b> أصبحت تستخدم أيضًا في بناء الخوادم، فصارت لغة واحدة لبناء واجهة الموقع وخلفيته معًا.</p>
+
+<h2>دور JavaScript في المنصات الإلكترونية</h2>
+<p>تتكون صفحة الويب من ثلاث طبقات: <b>HTML</b> للهيكل، و<b>CSS</b> للشكل، و<b>JavaScript</b> للسلوك والتفاعل. فعند الضغط على زر «أضف إلى السلة»، أو ظهور رسالة خطأ عند نسيان البريد الإلكتروني في نموذج التسجيل، أو تحديث الأسعار دون إعادة تحميل الصفحة، فالذي يعمل في الخلفية هو JavaScript.</p>
+
+<h2>أهم المفاهيم مع أمثلة</h2>
+<ol>
+  <li>
+    <strong>المتغيرات:</strong> تعرف بـ <b>let</b> للقيمة المتغيرة وبـ <b>const</b> للقيمة الثابتة.
+    <p>let name = "Mohamed"; const year = 2026; console.log("Hello " + name); // Hello Mohamed</p>
+  </li>
+  <li>
+    <strong>الدوال:</strong> كتلة كود تكتب مرة وتستخدم عدة مرات، مثل حساب إجمالي سعر منتج.
+    <p>function total(price, qty) { return price * qty; }<br>console.log(total(50, 3)); // 150</p>
+  </li>
+  <li>
+    <strong>المصفوفات والكائنات:</strong> المصفوفة تحفظ قائمة قيم، والكائن يحفظ بيانات شيء واحد بأسماء خصائصه، وهما الشكل الذي تُخزَّن به بيانات المنتجات والمستخدمين.
+    <p>const product = { name: "Laptop", price: 15000 }; const items = ["Pen", "Book", "Bag"];<br>items.push("Ruler"); console.log(items.length); // 4</p>
+  </li>
+  <li>
+    <strong>الشروط والحلقات:</strong> للتحكم في مسار البرنامج، كتطبيق خصم إذا زاد المبلغ عن حد معين.
+    <p>let amount = 1200; if (amount &gt; 1000) { amount = amount * 0.9; } // 10% discount<br>for (let i = 1; i &lt;= 3; i++) { console.log(i); }</p>
+  </li>
+  <li>
+    <strong>التعامل مع الصفحة (DOM) والأحداث:</strong> تتيح تغيير محتوى الصفحة عند حدوث إجراء من المستخدم مثل الضغط على زر.
+    <p>document.getElementById("btn").addEventListener("click", () =&gt; { document.getElementById("msg").textContent = "Welcome!"; });</p>
+  </li>
+  <li>
+    <strong>البرمجة غير المتزامنة:</strong> تسمح بطلب بيانات من الخادم دون تجميد الصفحة، باستخدام <b>fetch</b> مع <b>async/await</b>.
+    <p>async function loadProducts() { const res = await fetch("/api/products"); const data = await res.json(); console.log(data); }</p>
+  </li>
+</ol>
+
+<h2>كيف نضيف JavaScript إلى صفحة HTML</h2>
+<p>هناك ثلاث طرق:</p>
+<ul>
+  <li>كتابة الكود داخل وسم <b>script</b> في الصفحة نفسها.</li>
+  <li>كتابته داخل عنصر HTML مباشرة.</li>
+  <li><strong>الأفضل:</strong> وضعه في ملف خارجي بامتداد <b>js.</b> وربطه بالصفحة، لأن ذلك يفصل الكود عن التصميم ويسهل الصيانة وإعادة الاستخدام في أكثر من صفحة.</li>
+</ul>
+<p>&lt;!-- index.html --&gt; &lt;button id="btn"&gt;Click&lt;/button&gt; &lt;p id="msg"&gt;&lt;/p&gt; &lt;script src="app.js"&gt;&lt;/script&gt;</p>
+
+<h2>أنواع البيانات</h2>
+<p>تتعامل JavaScript مع عدة أنواع أساسية:</p>
+<ul>
+  <li><b>String:</b> النص</li>
+  <li><b>Number:</b> الرقم</li>
+  <li><b>Boolean:</b> القيمة المنطقية (صح أو خطأ)</li>
+  <li><b>Object:</b> الكائنات</li>
+  <li><b>null</b> و<b>undefined</b></li>
+</ul>
+<p>ويمكن معرفة نوع أي قيمة باستخدام <b>typeof</b>.</p>
+<p>console.log(typeof "Ahmed"); // string<br>console.log(typeof 25); // number<br>console.log(typeof true); // boolean<br>console.log(typeof [1, 2]); // object</p>
+
+<h2>دوال المصفوفات والدوال السهمية</h2>
+<p>توفر JavaScript دوال جاهزة للتعامل مع القوائم دون كتابة حلقات طويلة، مثل <b>filter</b> لاختيار عناصر بشرط معين و<b>map</b> لتحويل كل عنصر. وتكتب غالبًا بصيغة الدالة السهمية <b>=&gt;</b> المختصرة، وهي مفيدة في عرض المنتجات وتصفيتها.</p>
+<p>const prices = [120, 450, 80, 900];<br>const cheap = prices.filter(p =&gt; p &lt; 500); // [120, 450, 80]<br>const withTax = prices.map(p =&gt; p * 1.14); // adds 14% to each</p>
+
+<h2>مثال عملي: التحقق من نموذج التسجيل</h2>
+<p>من أكثر استخدامات JavaScript شيوعًا في المنصات الإلكترونية التحقق من بيانات المستخدم قبل إرسالها للخادم، مما يوفر الوقت ويعطي المستخدم رسالة فورية. المثال التالي يتأكد من أن البريد الإلكتروني يحتوي على علامة <b>@</b> وأن كلمة المرور لا تقل عن <b>8</b> أحرف.</p>
+<p>function validate(email, password) {<br>if (!email.includes("@")) return "Invalid email";<br>if (password.length &lt; 8) return "Password too short";<br>return "OK";<br>}</p>
+<p>console.log(validate("ali.com", "12345678")); // Invalid email<br>console.log(validate("ali@mail.com", "12345678")); // OK</p>
+<p><strong>ملحوظة مهمة:</strong> التحقق في المتصفح لتحسين التجربة فقط، ويجب إعادة التحقق في الخادم لأن المستخدم يستطيع تعطيل كود المتصفح أو تعديله.</p>
+
+<h2>تبادل البيانات بصيغة JSON</h2>
+<p>تتبادل المنصات الإلكترونية البيانات بين المتصفح والخادم بصيغة <b>JSON</b>، وهي نص خفيف الوزن يشبه شكل كائنات JavaScript. وتتحول البيانات بين النص والكائن باستخدام <b>JSON.parse</b> و<b>JSON.stringify</b>.</p>
+<p>const text = '{"name":"Laptop","price":15000}'; const obj = JSON.parse(text);<br>console.log(obj.price); // 15000<br>console.log(JSON.stringify(obj)); // back to text</p>
+
+<h2>معالجة الأخطاء</h2>
+<p>قد يفشل الكود لأسباب خارجة عن إرادتنا، كانقطاع الإنترنت أو وصول بيانات غير صالحة. ولتجنب توقف الصفحة نستخدم <b>try / catch</b> لالتقاط الخطأ وعرض رسالة مناسبة للمستخدم بدل أن يتعطل البرنامج.</p>
+<p>try { const data = JSON.parse("not valid json"); } catch (error) { console.log("Something went wrong:", error.message); }</p>
+
+<h2>أشهر الأدوات والاستخدامات</h2>
+<p>تستخدم JavaScript في التحقق من صحة النماذج، وبناء المتاجر الإلكترونية، ولوحات التحكم، والتطبيقات التي تعمل بدون إعادة تحميل. ومن أشهر مكتباتها وأطر عملها:</p>
+<ul>
+  <li><b>React</b> و<b>Vue</b> و<b>Angular</b> لبناء الواجهات.</li>
+  <li><b>Node.js</b> و<b>Express</b> لبناء الخوادم.</li>
+  <li><b>React Native</b> لتطبيقات الموبايل.</li>
+</ul>
+<p>مثال على استخدامها في الخادم: ملف صغير بـ Node.js يشغل خادمًا ويرد على الطلبات، وهذا يوضح كيف تكتب الواجهة والخلفية بنفس اللغة.</p>
+<p>const http = require("http");<br>const server = http.createServer((req, res) =&gt; { res.end("Hello from Node.js"); });<br>server.listen(3000); // open http://localhost:3000</p>
+
+<h2>الفرق بين JavaScript و Java</h2>
+<p>يخلط كثيرون بين اللغتين بسبب تشابه الاسم، لكنهما مختلفتان في الفكرة والاستخدام، والقائمة التالية توضح أهم الفروق:</p>
+<ul>
+  <li><b>النشأة:</b>
+    <ul>
+      <li>Java: صن مايكروسيستمز عام 1995.</li>
+      <li>JavaScript: نتسكيب عام 1995.</li>
+    </ul>
+  </li>
+  <li><b>طريقة التشغيل:</b>
+    <ul>
+      <li>Java: تُترجم إلى Bytecode وتعمل على JVM.</li>
+      <li>JavaScript: تنفذ داخل المتصفح أو Node.js.</li>
+    </ul>
+  </li>
+  <li><b>الأنواع:</b>
+    <ul>
+      <li>Java: ثابتة (يحدد النوع عند الكتابة).</li>
+      <li>JavaScript: ديناميكية (يتحدد النوع وقت التشغيل).</li>
+    </ul>
+  </li>
+  <li><b>الاستخدام الأشهر:</b>
+    <ul>
+      <li>Java: تطبيقات المؤسسات وأندرويد والأنظمة الكبيرة.</li>
+      <li>JavaScript: تفاعل صفحات الويب والخوادم الخفيفة.</li>
+    </ul>
+  </li>
+  <li><b>امتداد الملف:</b>
+    <ul>
+      <li>Java: java.</li>
+      <li>JavaScript: js.</li>
+    </ul>
+  </li>
+</ul>
+
+<h2>المميزات والتحديات</h2>
+<p><strong>من مميزاتها:</strong></p>
+<ul>
+  <li>سهولة التعلم.</li>
+  <li>دعم كل المتصفحات لها دون تثبيت برامج إضافية.</li>
+  <li>مجتمع ضخم ومكتبات جاهزة.</li>
+  <li>إمكانية استخدام لغة واحدة في الواجهة والخادم.</li>
+</ul>
+<p><strong>أما التحديات فمنها:</strong></p>
+<ul>
+  <li>الكود الكبير قد يصعب تنظيمه وصيانته.</li>
+  <li>بعض الأخطاء لا تظهر إلا وقت التشغيل لأن اللغة ديناميكية الأنواع، ولذلك ظهرت <b>TypeScript</b> لمعالجة ذلك.</li>
+  <li>يجب الحذر من ثغرات الأمان مثل <b>XSS</b> عند التعامل مع مدخلات المستخدم.</li>
+</ul>
+
+<h2>أفضل الممارسات عند كتابة الكود</h2>
+<ul>
+  <li>استخدم <b>const</b> افتراضيًا و<b>let</b> عند الحاجة للتغيير، وتجنب <b>var</b> القديمة.</li>
+  <li>اختر أسماء واضحة للمتغيرات والدوال تدل على وظيفتها، واكتب تعليقات قصيرة عند الحاجة.</li>
+  <li>اجعل كل دالة تؤدي مهمة واحدة فقط ليسهل اختبارها وإعادة استخدامها.</li>
+  <li>لا تثق في مدخلات المستخدم أبدًا، وتحقق منها وعالجها قبل عرضها في الصفحة لتجنب هجمات <b>XSS</b>.</li>
+  <li>ضع الكود في ملفات خارجية منظمة، واستخدم أدوات مثل <b>Git</b> لتتبع التعديلات.</li>
+</ul>
+
+<h2>الخاتمة</h2>
+<p>تعد <strong>JavaScript</strong> عنصرًا أساسيًا في تطبيقات الإنترنت والمنصات الإلكترونية الحديثة، لأنها تحول الصفحات الثابتة إلى تطبيقات تفاعلية، وتتيح بناء الموقع كاملًا بلغة واحدة. وإتقان أساسياتها يفتح الباب لتعلم الأطر الحديثة وبناء منصات متكاملة.</p>
+
+<h2>المراجع</h2>
+<ol>
+  <li>MDN Web Docs, JavaScript Guide: <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">https://developer.mozilla.org/en-US/docs/Web/JavaScript</a></li>
+  <li>The Modern JavaScript Tutorial: <a href="https://javascript.info" target="_blank">https://javascript.info</a></li>
+  <li>ECMA International, ECMAScript Language Specification: <a href="https://ecma-international.org" target="_blank">https://ecma-international.org</a></li>
+  <li>W3Schools, JavaScript Tutorial: <a href="https://www.w3schools.com/js/" target="_blank">https://www.w3schools.com/js/</a></li>
+</ol>
+</body>
+</html>
